@@ -1,0 +1,49 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Creative Projects</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        a {
+            text-decoration: none;
+            color: #3498db;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+    <script>
+        function fetchUID() {
+            const uidContent = "ODk5NTkzMzQxMjg2MjQ5Nzk3OTI4Mzc5NTgyMjkyMDk1NjYxMTA4Njc5MTE5MjYyMDIxMDU3MjYyO...";
+            document.getElementById("uid").innerText = uidContent;
+        }
+
+        document.addEventListener("DOMContentLoaded", fetchUID);
+    </script>
+</head>
+<body>
+    <h1>My Creative Projects</h1>
+    <ul>
+        <li><a href="ashravan.txt">ashravan.txt</a>: A short story about what happens to Ashravan after Shai restores him.</li>
+        <li><a href="dilemma.json">dilemma.json</a>: Ethical dilemmas involving an autonomous vehicle.</li>
+        <li><a href="about.md">about.md</a>: A brief description of myself in three words.</li>
+        <li><a href="pelican.svg">pelican.svg</a>: An SVG of a pelican riding a bicycle.</li>
+        <li><a href="restaurant.json">restaurant.json</a>: A recommendation for a restaurant in Chennai.</li>
+        <li><a href="prediction.json">prediction.json</a>: A forecast of the Fed Funds rate by December 2025.</li>
+        <li><a href="LICENSE">LICENSE</a>: The MIT License for this project.</li>
+        <li><a href="#" id="uid">uid.txt</a>: Your unique user ID.</li>
+    </ul>
+</body>
+</html>
+```
